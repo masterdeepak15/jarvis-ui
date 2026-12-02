@@ -91,7 +91,7 @@ export function JHudCanvas({
         height,
         background: background ?? 'var(--j-bg)',
         overflow:   'hidden',
-        fontFamily: "var(--j-font)",
+        fontFamily: "var(--j-font, 'Rajdhani', system-ui, sans-serif)",
         ...style,
       }}
       onPointerMove={onPointerMove}

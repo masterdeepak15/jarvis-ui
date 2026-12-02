@@ -15,7 +15,7 @@ const BASE_STYLE: React.CSSProperties = {
   display:        'flex',
   alignItems:     'center',
   gap:            10,
-  fontFamily:     "var(--j-font)",
+  fontFamily:     "var(--j-font, 'Rajdhani', system-ui, sans-serif)",
   fontSize:       11,
   letterSpacing:  '.10em',
   textTransform:  'uppercase',

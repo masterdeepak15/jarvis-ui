@@ -43,7 +43,7 @@ export function JModal({ open, onClose, title, subTitle, closable = true, closeO
     overflow:   'hidden',
     clipPath:   `polygon(${notchSize} 0%, 100% 0%, 100% calc(100% - ${notchSize}), calc(100% - ${notchSize}) 100%, 0% 100%, 0% ${notchSize})`,
     border:     '1px solid var(--j-accent)',
-    fontFamily: "var(--j-font)",
+    fontFamily: "var(--j-font, 'Rajdhani', system-ui, sans-serif)",
   }
 
   return createPortal(

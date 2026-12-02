@@ -52,7 +52,7 @@ export function JTimePicker({
     background:    'var(--j-bg-panel)',
     border:        '1px solid var(--j-border)',
     color:         'var(--j-accent)',
-    fontFamily:    "var(--j-font)",
+    fontFamily:    "var(--j-font, 'Rajdhani', system-ui, sans-serif)",
     fontSize:      16,
     letterSpacing: '.1em',
     outline:       'none',
@@ -71,7 +71,7 @@ export function JTimePicker({
         onBlur={e => commitH(e.target.value)}
         style={numStyle}
       />
-      <span style={{ color: 'var(--j-accent)', fontFamily: "var(--j-font)", fontSize: 16, userSelect: 'none' }}>:</span>
+      <span style={{ color: 'var(--j-accent)', fontFamily: "var(--j-font, 'Rajdhani', system-ui, sans-serif)", fontSize: 16, userSelect: 'none' }}>:</span>
       <input
         type="number"
         min={0} max={59}

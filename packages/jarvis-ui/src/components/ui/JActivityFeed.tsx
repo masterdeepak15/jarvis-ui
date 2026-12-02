@@ -62,7 +62,7 @@ export function JActivityFeed({
   const maxH = maxRows * rowHeight
 
   return (
-    <div className={className} style={{ fontFamily: "var(--j-font)", ...style }}>
+    <div className={className} style={{ fontFamily: "var(--j-font, 'Rajdhani', system-ui, sans-serif)", ...style }}>
       <div
         ref={scrollRef}
         onMouseEnter={() => setPaused(true)}

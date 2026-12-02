@@ -61,7 +61,7 @@ export function JSpinner({ size = '64px', color = 'cyan', label, showLabel = tru
           color: 'var(--j-accent)',
           letterSpacing: '.12em',
           textTransform: 'uppercase',
-          fontFamily: "var(--j-font)",
+          fontFamily: "var(--j-font, 'Rajdhani', system-ui, sans-serif)",
         }}>
           {label}
         </span>

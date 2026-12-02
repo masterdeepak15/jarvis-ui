@@ -60,7 +60,7 @@ export function JThemePicker({ compact = false, showCustom = true }: JThemePicke
 
   return (
     <div style={{
-      fontFamily: "var(--j-font)",
+      fontFamily: "var(--j-font, 'Rajdhani', system-ui, sans-serif)",
       padding:    compact ? '0' : '12px 14px',
     }}>
       {!compact && (
@@ -86,7 +86,7 @@ export function JThemePicker({ compact = false, showCustom = true }: JThemePicke
               {!compact && (
                 <span style={{
                   fontSize:      '9px',
-                  fontFamily:    "var(--j-font)",
+                  fontFamily:    "var(--j-font, 'Rajdhani', system-ui, sans-serif)",
                   letterSpacing: '.08em',
                   textTransform: 'uppercase',
                   color:         active ? 'var(--j-bg)' : color,
@@ -121,7 +121,7 @@ export function JThemePicker({ compact = false, showCustom = true }: JThemePicke
             />
             <span style={{
               fontSize: '10px', color: 'var(--j-text-muted)',
-              fontFamily: "var(--j-font)",
+              fontFamily: "var(--j-font, 'Rajdhani', system-ui, sans-serif)",
             }}>
               {customAccent}
             </span>
@@ -157,7 +157,7 @@ export function JThemePicker({ compact = false, showCustom = true }: JThemePicke
             style={{
               padding: '7px 14px', background: 'var(--j-accent-12)',
               border: '1px solid var(--j-border)',
-              color: 'var(--j-accent)', fontFamily: "var(--j-font)",
+              color: 'var(--j-accent)', fontFamily: "var(--j-font, 'Rajdhani', system-ui, sans-serif)",
               fontSize: '10px', letterSpacing: '.10em', textTransform: 'uppercase',
               cursor: 'pointer',
               clipPath: 'polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)',

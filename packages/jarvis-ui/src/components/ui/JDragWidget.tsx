@@ -81,7 +81,7 @@ export function JDragWidget({
         background:   'var(--j-bg-card)',
         border:       `1px solid ${accent}`,
         boxShadow:    `0 0 12px ${accent}22`,
-        fontFamily:   "var(--j-font)",
+        fontFamily:   "var(--j-font, 'Rajdhani', system-ui, sans-serif)",
         userSelect:   'none',
         transition:   dragging ? 'none' : 'box-shadow .2s',
         zIndex:       dragging ? 100 : 10,

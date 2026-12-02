@@ -96,7 +96,7 @@ export function JRadialMenu({
         display:        'inline-flex',
         alignItems:     'center',
         justifyContent: 'center',
-        fontFamily:     "var(--j-font)",
+        fontFamily:     "var(--j-font, 'Rajdhani', system-ui, sans-serif)",
       } as CSSProperties}
     >
       {/* Context provider — children (JRadialItem) register here, render null */}

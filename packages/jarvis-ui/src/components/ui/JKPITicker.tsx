@@ -102,7 +102,7 @@ export function JKPITicker({
         background: `linear-gradient(to right, var(--j-bg-card), transparent)`,
         pointerEvents: 'none',
       }} />
-      <div ref={trackRef} style={{ display: 'inline-flex', whiteSpace: 'nowrap', fontFamily: "var(--j-font)", willChange: 'transform' }}>
+      <div ref={trackRef} style={{ display: 'inline-flex', whiteSpace: 'nowrap', fontFamily: "var(--j-font, 'Rajdhani', system-ui, sans-serif)", willChange: 'transform' }}>
         {renderItems()}
         {renderItems()}
       </div>

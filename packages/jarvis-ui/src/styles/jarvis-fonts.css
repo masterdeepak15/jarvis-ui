@@ -1,5 +1,14 @@
-/* Bundled fonts — Rajdhani (UI) + Share Tech Mono (numbers). SIL OFL; see src/fonts/OFL-*.txt */
-@font-face{font-family:'Rajdhani';src:url(../fonts/Rajdhani-Regular.ttf) format('truetype');font-weight:400;font-display:swap}
-@font-face{font-family:'Rajdhani';src:url(../fonts/Rajdhani-Medium.ttf) format('truetype');font-weight:500;font-display:swap}
-@font-face{font-family:'Rajdhani';src:url(../fonts/Rajdhani-SemiBold.ttf) format('truetype');font-weight:600 700;font-display:swap}
-@font-face{font-family:'Share Tech Mono';src:url(../fonts/ShareTechMono-Regular.ttf) format('truetype');font-weight:400;font-display:swap}
+/* Bundled fonts — Rajdhani (UI) + Share Tech Mono (numbers). SIL OFL; see src/fonts/OFL-*.txt. No network. */
+@font-face{font-family:'Rajdhani';src:url(../fonts/Rajdhani-Light.woff2) format('woff2');font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:'Rajdhani';src:url(../fonts/Rajdhani-Regular.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Rajdhani';src:url(../fonts/Rajdhani-Medium.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Rajdhani';src:url(../fonts/Rajdhani-SemiBold.woff2) format('woff2');font-weight:600 700;font-style:normal;font-display:swap}
+@font-face{font-family:'Share Tech Mono';src:url(../fonts/ShareTechMono-Regular.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+
+/* Numbers / readouts use Share Tech Mono */
+.j-chart-value-label, .j-chart-donut-center-val, .j-chart-donut-legend-pct,
+.j-os-notif-center__time, .j-os-menubar__clock,
+.j-text-val, .j-data-val, .j-hfc-delta,
+.j-hl-val, .j-hl-cir-val, .j-hl-badge-val, .j-hl-panel-val {
+  font-family: var(--j-font-mono, 'Share Tech Mono', 'Courier New', monospace);
+}

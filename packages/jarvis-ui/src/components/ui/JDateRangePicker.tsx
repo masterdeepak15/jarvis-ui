@@ -59,7 +59,7 @@ export function JDateRangePicker({
     background:    'var(--j-bg-panel)',
     border:        '1px solid var(--j-border)',
     color:         current.from ? 'var(--j-accent)' : 'var(--j-text-dim)',
-    fontFamily:    "var(--j-font)",
+    fontFamily:    "var(--j-font, 'Rajdhani', system-ui, sans-serif)",
     fontSize:      12,
     letterSpacing: '.08em',
     cursor:        disabled ? 'not-allowed' : 'pointer',
@@ -78,7 +78,7 @@ export function JDateRangePicker({
     clipPath:   'polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%)',
     padding:    '8px 12px',
     color:      'var(--j-text-primary)',
-    fontFamily: "var(--j-font)",
+    fontFamily: "var(--j-font, 'Rajdhani', system-ui, sans-serif)",
   }
 
   return (
