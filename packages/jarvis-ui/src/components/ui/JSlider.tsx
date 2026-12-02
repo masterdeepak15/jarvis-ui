@@ -38,7 +38,7 @@ export function JSlider({
       display:    'flex',
       alignItems: 'center',
       gap:        10,
-      fontFamily: "var(--j-font)",
+      fontFamily: "var(--j-font, 'Rajdhani', system-ui, sans-serif)",
       opacity:    disabled ? 0.4 : 1,
     }}>
       <div style={{ position: 'relative', flex: 1, height: 20 }}>

@@ -286,7 +286,7 @@ html, body {
   overflow: hidden;
   background: var(--j-bg);
   color: var(--j-text-primary);
-  font-family: var(--j-font);
+  font-family: var(--j-font, 'Rajdhani', system-ui, sans-serif);
 }
 
 /* Root wrapper — takes full viewport, never scrolls */
@@ -297,7 +297,7 @@ html, body {
   overflow: hidden;
   background: var(--j-bg);
   color: var(--j-text-primary);
-  font-family: var(--j-font);
+  font-family: var(--j-font, 'Rajdhani', system-ui, sans-serif);
   position: relative;
 }
 
@@ -363,7 +363,7 @@ html, body {
   background: var(--j-bg-card);
   padding: 14px 16px;
   overflow: hidden;
-  font-family: var(--j-font);
+  font-family: var(--j-font, 'Rajdhani', system-ui, sans-serif);
   color: var(--j-text-primary);
 }
 
@@ -433,7 +433,7 @@ html, body {
 /* ================================================================
    BUTTONS — using var()
 ================================================================ */
-.j-btn { position:relative;display:inline-flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;border:none;background:transparent;padding:0;font-family:var(--j-font);white-space:nowrap;overflow:hidden; }
+.j-btn { position:relative;display:inline-flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;border:none;background:transparent;padding:0;font-family:var(--j-font, 'Rajdhani', system-ui, sans-serif);white-space:nowrap;overflow:hidden; }
 .j-btn .j-btn-label { position:relative;z-index:2;font-size:var(--j-font-sz,12px);font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:0 var(--j-px,20px);height:var(--j-h,var(--j-h-md,40px));display:flex;align-items:center; }
 .j-btn .j-btn-shine { position:absolute;top:0;bottom:0;width:50px;left:-60px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.25),transparent);pointer-events:none;z-index:3;animation:j-btn-shine var(--j-dur-shine) ease-in-out infinite; }
 

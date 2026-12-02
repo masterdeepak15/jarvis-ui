@@ -49,7 +49,7 @@ export function JBadge({ color = 'cyan', size = 'sm', shape = 'angular', blink =
     alignItems:    'center',
     letterSpacing: '0.10em',
     textTransform: 'uppercase',
-    fontFamily:    "var(--j-font)",
+    fontFamily:    "var(--j-font, 'Rajdhani', system-ui, sans-serif)",
     ...(COLOR_STYLE[color] ?? COLOR_STYLE.cyan),
     ...(SIZE_STYLE[size]   ?? SIZE_STYLE.sm),
     ...SHAPE_STYLE[shape],

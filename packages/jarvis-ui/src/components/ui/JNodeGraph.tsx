@@ -159,7 +159,7 @@ export function JNodeGraph({
         background: 'var(--j-bg-card)',
         overflow:   'hidden',
         border:     '1px solid var(--j-accent-18)',
-        fontFamily: "var(--j-font)",
+        fontFamily: "var(--j-font, 'Rajdhani', system-ui, sans-serif)",
       } as CSSProperties}
       onMouseMove={onMouseMove}
       onMouseUp={stopDrag}

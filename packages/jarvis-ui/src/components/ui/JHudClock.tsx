@@ -71,7 +71,7 @@ export function JHudClock({
   })
 
   return (
-    <div className={className} style={{ display: 'inline-flex', flexDirection: 'column', alignItems: 'center', gap: 6, fontFamily: "var(--j-font)", ...style }}>
+    <div className={className} style={{ display: 'inline-flex', flexDirection: 'column', alignItems: 'center', gap: 6, fontFamily: "var(--j-font, 'Rajdhani', system-ui, sans-serif)", ...style }}>
       {analog && (
         <svg width={size} height={size}>
           {/* Outer ring */}

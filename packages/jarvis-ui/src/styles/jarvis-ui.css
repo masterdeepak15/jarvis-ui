@@ -42,19 +42,10 @@
   --j-green-dim:   var(--j-ok-12);
 
   /* — Backgrounds — */
-  --j-bg:          var(--j-bg);
-  --j-bg-card:     var(--j-bg-card);
-  --j-bg-card-alt: var(--j-bg-card-alt);
-  --j-bg-danger:   var(--j-bg-danger);
 
   /* — Borders — */
-  --j-border:      var(--j-border);
-  --j-border-mid:  var(--j-border-mid);
-  --j-border-full: var(--j-border-full);
-  --j-border-dim:  var(--j-border-dim);
 
   /* — Typography — */
-  --j-font:        var(--j-font);
   --j-letter-xs:   0.10em;
   --j-letter-sm:   0.12em;
   --j-letter-lg:   0.16em;
@@ -223,7 +214,7 @@
 .j-root {
   background: var(--j-bg);
   color: var(--j-text-primary);
-  font-family: var(--j-font);
+  font-family: var(--j-font, 'Rajdhani', system-ui, sans-serif);
   min-height: 100vh;
 }
 
@@ -348,7 +339,7 @@
   background: var(--j-bg-card);
   padding: 14px 16px;
   overflow: hidden;
-  font-family: var(--j-font);
+  font-family: var(--j-font, 'Rajdhani', system-ui, sans-serif);
   color: var(--j-text-primary);
 }
 
@@ -710,7 +701,7 @@
   border: none;
   background: transparent;
   padding: 0;
-  font-family: var(--j-font);
+  font-family: var(--j-font, 'Rajdhani', system-ui, sans-serif);
   white-space: nowrap;
 }
 .j-btn .j-btn-label {
@@ -1043,7 +1034,7 @@
   position: relative;
   background: var(--j-bg-card);
   overflow: hidden;
-  font-family: var(--j-font);
+  font-family: var(--j-font, 'Rajdhani', system-ui, sans-serif);
   box-sizing: border-box;
 }
 
@@ -1281,7 +1272,7 @@
 .j-hl {
   display: inline-flex;
   align-items: center;
-  font-family: var(--j-font);
+  font-family: var(--j-font, 'Rajdhani', system-ui, sans-serif);
   position: relative;
 }
 

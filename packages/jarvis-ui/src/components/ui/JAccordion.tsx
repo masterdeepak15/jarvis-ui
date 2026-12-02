@@ -50,7 +50,7 @@ export function JAccordion({
     <div style={{
       border:     '1px solid var(--j-accent-12)',
       overflow:   'hidden',
-      fontFamily: "var(--j-font)",
+      fontFamily: "var(--j-font, 'Rajdhani', system-ui, sans-serif)",
     }}>
       {/* Header */}
       <button
@@ -69,7 +69,7 @@ export function JAccordion({
           width:      '100%',
           background: isOpen ? 'var(--j-accent-05)' : 'transparent',
           border:     'none',
-          fontFamily: "var(--j-font)",
+          fontFamily: "var(--j-font, 'Rajdhani', system-ui, sans-serif)",
           textAlign:  'left',
           userSelect: 'none',
           transition: 'background 0.2s',

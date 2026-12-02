@@ -130,7 +130,7 @@ export function JArcReactor({
       {label && (
         <div style={{
           fontSize: 8, color: hex, letterSpacing: '0.18em',
-          fontFamily: "var(--j-font)",
+          fontFamily: "var(--j-font, 'Rajdhani', system-ui, sans-serif)",
         }}>
           {label}
         </div>

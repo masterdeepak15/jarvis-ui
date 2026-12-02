@@ -103,7 +103,7 @@ export function JBootScreen({
         inset:      0,
         zIndex:     9999,
         background: 'var(--j-bg)',
-        fontFamily: "var(--j-font)",
+        fontFamily: "var(--j-font, 'Rajdhani', system-ui, sans-serif)",
         overflow:   'hidden',
       }}
     >
