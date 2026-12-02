@@ -35,7 +35,7 @@ export function JTextArea({
     border:        `1px solid ${error ? 'var(--j-err)' : 'var(--j-border)'}`,
     borderColor:   error ? 'var(--j-err)' : 'var(--j-border)',
     color:         error ? 'var(--j-err)' : 'var(--j-accent)',
-    fontFamily:    "'Courier New', monospace",
+    fontFamily:    "var(--j-font)",
     fontSize:      SIZE_FONT[size] ?? 12,
     letterSpacing: '.08em',
     padding:       '10px 12px',

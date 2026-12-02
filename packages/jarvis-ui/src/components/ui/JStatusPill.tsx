@@ -37,7 +37,7 @@ export function JStatusPill({ state = 'active', blink = false, children }: JStat
         background: bg,
         borderLeft: `2px solid ${accent}`,
         clipPath:   'polygon(0 0, 100% 0, calc(100% - 8px) 100%, 0 100%)',
-        fontFamily: "'Courier New', monospace",
+        fontFamily: "var(--j-font)",
       }}
     >
       <span className="j-status-dot" style={DOT_OVERRIDE[state]} />

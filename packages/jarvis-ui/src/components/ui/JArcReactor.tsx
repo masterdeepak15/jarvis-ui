@@ -122,7 +122,7 @@ export function JArcReactor({
 
         {/* Level text in core */}
         <text x={cx} y={cy + 4} textAnchor="middle" fill={hex}
-          fontSize={r4 * 0.9} fontFamily="'Courier New'" fontWeight="700">
+          fontSize={r4 * 0.9} fontFamily="Rajdhani" fontWeight="700">
           {Math.round(level)}
         </text>
       </svg>
@@ -130,7 +130,7 @@ export function JArcReactor({
       {label && (
         <div style={{
           fontSize: 8, color: hex, letterSpacing: '0.18em',
-          fontFamily: "'Courier New', monospace",
+          fontFamily: "var(--j-font)",
         }}>
           {label}
         </div>

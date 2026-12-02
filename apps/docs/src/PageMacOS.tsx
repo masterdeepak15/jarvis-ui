@@ -234,7 +234,7 @@ function TerminalApp() {
   const termStyle: React.CSSProperties = {
     height: '100%', display: 'flex', flexDirection: 'column',
     background: 'rgba(10, 10, 10, 0.97)', color: '#e2e2e2',
-    fontFamily: "'SF Mono', 'Monaco', 'Menlo', 'Courier New', monospace",
+    fontFamily: "'SF Mono', 'Monaco', 'Menlo', var(--j-font)",
     fontSize: 13, lineHeight: 1.55,
   }
 

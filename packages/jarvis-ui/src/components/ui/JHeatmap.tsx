@@ -43,7 +43,7 @@ export function JHeatmap({
   const accent = ACCENT_VAR[color] ?? ACCENT_VAR.cyan
 
   return (
-    <div className={className} style={{ fontFamily: "'Courier New', monospace", ...style }}>
+    <div className={className} style={{ fontFamily: "var(--j-font)", ...style }}>
       {title && (
         <div style={{ fontSize: 8, color: accent, letterSpacing: '0.18em', marginBottom: 8 }}>
           {title}

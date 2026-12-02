@@ -98,7 +98,7 @@ function HudTable({
     <div style={{ background:'var(--j-bg-card)', border:'1px solid var(--j-border-dim)', overflow:'hidden' }}>
       <div style={{ height:2, background:'linear-gradient(90deg,var(--j-accent),var(--j-accent-08))' }} />
       <div style={{ overflowX:'auto' }}>
-        <table style={{ width:'100%', borderCollapse:'collapse', fontFamily:"'Courier New',monospace", fontSize:11 }}>
+        <table style={{ width:'100%', borderCollapse:'collapse', fontFamily:"var(--j-font)", fontSize:11 }}>
           <thead>
             <tr>
               {COLS.map(col => (
@@ -141,7 +141,7 @@ function HudTable({
                       padding:'7px 12px',
                       borderBottom:'1px solid var(--j-accent-05)',
                       color: state==='error'?'var(--j-err)':state==='warning'?'var(--j-warn)':'var(--j-text-secondary)',
-                      fontSize:11, fontFamily:"'Courier New',monospace",
+                      fontSize:11, fontFamily:"var(--j-font)",
                     }}>
                       <Cell col={col} row={row} />
                     </td>
@@ -238,7 +238,7 @@ function TabClientSide() {
         {sortCol && (
           <button onClick={() => { setSortCol(null); setSortAsc(true) }} style={{
             background:'none', border:'1px solid var(--j-err-25)', color:'var(--j-err)',
-            fontFamily:"'Courier New',monospace", fontSize:8, padding:'4px 8px', cursor:'pointer',
+            fontFamily:"var(--j-font)", fontSize:8, padding:'4px 8px', cursor:'pointer',
             letterSpacing:'0.1em',
           }}>✕ CLEAR SORT</button>
         )}
@@ -365,7 +365,7 @@ function TabDirect() {
           return (
             <div key={st} style={{
               background:'var(--j-bg-card)', border:`1px solid ${statusColor(st)}33`,
-              padding:'10px 14px', fontFamily:"'Courier New',monospace",
+              padding:'10px 14px', fontFamily:"var(--j-font)",
               clipPath:'polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)',
             }}>
               <JDataRow label={st.toUpperCase()} value={`${count} devices`}

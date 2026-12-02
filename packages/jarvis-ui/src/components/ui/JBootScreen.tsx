@@ -103,7 +103,7 @@ export function JBootScreen({
         inset:      0,
         zIndex:     9999,
         background: 'var(--j-bg)',
-        fontFamily: "'Courier New', monospace",
+        fontFamily: "var(--j-font)",
         overflow:   'hidden',
       }}
     >

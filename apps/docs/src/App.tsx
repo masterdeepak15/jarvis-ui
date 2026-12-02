@@ -536,7 +536,7 @@ function PageNetwork() {
             { key: 'live',     label: '⊕ INTERACTIVE' },
           ] as const).map(t => (
             <button key={t.key} onClick={() => setGraphTab(t.key)} style={{
-              padding: '5px 12px', fontFamily: "'Courier New',monospace", fontSize: 8,
+              padding: '5px 12px', fontFamily: "var(--j-font)", fontSize: 8,
               letterSpacing: '0.1em', cursor: 'pointer',
               background: graphTab === t.key ? 'var(--j-accent-18)' : 'var(--j-bg-card)',
               border: `1px solid ${graphTab === t.key ? 'var(--j-accent-50)' : 'var(--j-border-dim)'}`,
@@ -896,7 +896,7 @@ function LoginPage({ onLogin }: { onLogin: () => void }) {
   return (
     <div style={{
       minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center',
-      background: 'var(--j-bg)', fontFamily: "'Courier New', monospace",
+      background: 'var(--j-bg)', fontFamily: "var(--j-font)",
     }}>
       <div style={{ width: 360 }}>
         <JHudFrame>
@@ -979,7 +979,7 @@ function ThemeToggle() {
         background:     isLight ? 'var(--j-accent-18)' : 'var(--j-bg-card)',
         border:         '1px solid var(--j-border)',
         color:          'var(--j-accent)',
-        fontFamily:     "'Courier New', monospace",
+        fontFamily:     "var(--j-font)",
         fontSize:       9,
         letterSpacing:  '0.12em',
         cursor:         'pointer',
@@ -1008,7 +1008,7 @@ function Dashboard({ onLock }: { onLock: () => void }) {
           style={{
             position: 'absolute', top: backTop, left: 12, zIndex: 9999,
             padding: '4px 12px', cursor: 'pointer', fontSize: 10, letterSpacing: '0.1em',
-            fontFamily: "'Courier New', monospace",
+            fontFamily: "var(--j-font)",
             background: 'rgba(0,0,0,0.55)', color: '#fff',
             border: '1px solid rgba(255,255,255,0.25)',
             clipPath: 'polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)',

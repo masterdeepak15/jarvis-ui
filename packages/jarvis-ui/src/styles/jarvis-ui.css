@@ -54,7 +54,7 @@
   --j-border-dim:  var(--j-border-dim);
 
   /* — Typography — */
-  --j-font:        'Courier New', 'Lucida Console', monospace;
+  --j-font:        var(--j-font);
   --j-letter-xs:   0.10em;
   --j-letter-sm:   0.12em;
   --j-letter-lg:   0.16em;

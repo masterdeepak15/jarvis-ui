@@ -75,7 +75,7 @@ function UnitPopup({ unit }: { unit: UnitMarker }) {
   return (
     <div style={{
       background: 'var(--j-bg-card)', border: `1px solid ${STATE_COLORS[unit.state]}55`,
-      padding: '12px 14px', fontFamily: "'Courier New', monospace", minWidth: 220,
+      padding: '12px 14px', fontFamily: "var(--j-font)", minWidth: 220,
       boxShadow: `0 0 20px ${STATE_COLORS[unit.state]}33`,
       clipPath: 'polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)',
     }}>
@@ -115,7 +115,7 @@ function makeHudIcon(unit: UnitMarker, selected: boolean) {
     ${isHQ
       ? `<polygon points="${size/2},4 ${size-4},${size/2} ${size/2},${size-4} 4,${size/2}" fill="none" stroke="${c}" stroke-width="${selected?2.5:1.5}" filter="url(#g-${unit.id})"/>`
       : `<polygon points="${size/2},4 ${size-4},${size-4} 4,${size-4}" fill="${c}22" stroke="${c}" stroke-width="${selected?2.5:1.5}" filter="url(#g-${unit.id})"/>`}
-    <text x="${size/2}" y="${size/2+(isHQ?4:5)}" text-anchor="middle" font-family="Courier New,monospace" font-size="${isHQ?10:8}" fill="${c}" font-weight="bold">${isHQ?'HQ':unit.id.slice(0,1)}</text>
+    <text x="${size/2}" y="${size/2+(isHQ?4:5)}" text-anchor="middle" font-family="Rajdhani,sans-serif" font-size="${isHQ?10:8}" fill="${c}" font-weight="bold">${isHQ?'HQ':unit.id.slice(0,1)}</text>
   </svg>`
   return L.divIcon({ html: svg, className: 'j-leaflet-marker j-marker-drop', iconSize: [size,size], iconAnchor: [size/2,size/2], popupAnchor: [0,-size/2] })
 }
@@ -243,7 +243,7 @@ function GoogleMapView() {
         background: 'var(--j-bg-card)',
         border: '1px solid var(--j-border)',
         display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 16,
-        fontFamily: "'Courier New', monospace",
+        fontFamily: "var(--j-font)",
         clipPath: 'polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%)',
       }}>
         <div style={{ fontSize: 32, opacity: 0.3 }}>🌐</div>
@@ -258,7 +258,7 @@ function GoogleMapView() {
       </div>
       <div style={{ display:'grid', gridTemplateColumns:'repeat(4,1fr)', gap:10 }}>
         {FIELD_UNITS.slice(1,5).map(u => (
-          <div key={u.id} style={{ background:'var(--j-bg-card)', border:`1px solid ${STATE_COLORS[u.state]}33`, padding:'10px 12px', fontFamily:"'Courier New',monospace", clipPath:'polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)' }}>
+          <div key={u.id} style={{ background:'var(--j-bg-card)', border:`1px solid ${STATE_COLORS[u.state]}33`, padding:'10px 12px', fontFamily:"var(--j-font)", clipPath:'polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)' }}>
             <div style={{ fontSize:9, color:STATE_COLORS[u.state], marginBottom:4, letterSpacing:'0.1em' }}>{u.callsign}</div>
             <JDataRow label="LAT" value={`${u.lat.toFixed(4)}°`} />
             <JDataRow label="LNG" value={`${u.lng.toFixed(4)}°`} />
@@ -373,7 +373,7 @@ function UnitRoster({ selected, onSelect }: { selected: string|null; onSelect: (
           background:  selected===unit.id ? `${STATE_COLORS[unit.state]}18` : 'var(--j-bg-card)',
           border:      `1px solid ${selected===unit.id ? STATE_COLORS[unit.state]+'88' : 'var(--j-border-dim)'}`,
           padding:     '8px 10px', cursor:'pointer', textAlign:'left',
-          fontFamily:  "'Courier New', monospace",
+          fontFamily:  "var(--j-font)",
           clipPath:    'polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)',
           transition:  'all .15s',
           boxShadow:   selected===unit.id ? `0 0 10px ${STATE_COLORS[unit.state]}22` : 'none',
@@ -435,7 +435,7 @@ export function PageMap() {
         {FIELD_UNITS.filter(u => u.id!=='HQ').slice(0,4).map(unit => (
           <div key={unit.id} style={{
             background:'var(--j-bg-card)', border:`1px solid ${STATE_COLORS[unit.state]}33`,
-            padding:'10px 12px', fontFamily:"'Courier New',monospace",
+            padding:'10px 12px', fontFamily:"var(--j-font)",
             clipPath:'polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)',
           }}>
             <div style={{ display:'flex', justifyContent:'space-between', marginBottom:6 }}>

@@ -10,7 +10,7 @@ export interface JFormFieldProps {
 
 export function JFormField({ label, error, hint, required, children }: JFormFieldProps) {
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 4, fontFamily: "'Courier New', monospace" }}>
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 4, fontFamily: "var(--j-font)" }}>
       {label && (
         <label style={{
           fontSize:      10,

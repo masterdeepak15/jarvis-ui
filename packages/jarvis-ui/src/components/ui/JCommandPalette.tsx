@@ -154,7 +154,7 @@ export function JCommandPalette({
         clipPath:   'polygon(18px 0%,100% 0%,100% calc(100% - 18px),calc(100% - 18px) 100%,0% 100%,0% 18px)',
         border:     '1px solid var(--j-accent-25)',
         boxShadow:  '0 0 40px var(--j-accent-12),0 0 80px var(--j-accent-05)',
-        fontFamily: "'Courier New', monospace",
+        fontFamily: "var(--j-font)",
       }}>
         {/* Corner brackets */}
         <div style={cornerTL} />
@@ -208,7 +208,7 @@ export function JCommandPalette({
               outline:       'none',
               color:         'var(--j-text-primary)',
               fontSize:      14,
-              fontFamily:    "'Courier New', monospace",
+              fontFamily:    "var(--j-font)",
               letterSpacing: '0.06em',
               boxSizing:     'border-box',
             } as CSSProperties}

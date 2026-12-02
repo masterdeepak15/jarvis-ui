@@ -104,7 +104,7 @@ export function JTabs({ activeTab: controlledTab, onTabChange, children }: JTabs
                 background:    'transparent',
                 border:        'none',
                 cursor:        def.disabled ? 'not-allowed' : 'pointer',
-                fontFamily:    "'Courier New', monospace",
+                fontFamily:    "var(--j-font)",
                 fontSize:      10,
                 fontWeight:    600,
                 letterSpacing: '0.12em',

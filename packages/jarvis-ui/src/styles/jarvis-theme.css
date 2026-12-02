@@ -77,7 +77,8 @@
     --j-notch-lg: 20px;
     --j-rail-w: 3px;
     /* Font */
-    --j-font: 'Courier New', 'Lucida Console', monospace;
+    --j-font: 'Rajdhani', 'Segoe UI', system-ui, sans-serif;
+    --j-font-mono: 'Share Tech Mono', 'Courier New', monospace;
 }
 
 /* ── AMBER THEME ──────────────────────────────────────────────── */

@@ -48,7 +48,7 @@ export function JOrb({
         justifyContent: 'center',
         cursor:         onClick ? 'pointer' : 'default',
         flexShrink:     0,
-        fontFamily:     "'Courier New', monospace",
+        fontFamily:     "var(--j-font)",
       }}
     >
       {/* Outer dashed ring — slowest */}
@@ -152,7 +152,7 @@ export function JOrb({
               letterSpacing: '0.16em',
               textTransform: 'uppercase',
               textShadow:    '0 0 16px var(--j-accent)',
-              fontFamily:    "'Courier New', monospace",
+              fontFamily:    "var(--j-font)",
             }}
           >
             {systemName}
@@ -163,7 +163,7 @@ export function JOrb({
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
             marginTop:     2,
-            fontFamily:    "'Courier New', monospace",
+            fontFamily:    "var(--j-font)",
             animation:     'j-pulse var(--j-dur-pulse) ease-in-out infinite',
           }}>
             {stateLabel}

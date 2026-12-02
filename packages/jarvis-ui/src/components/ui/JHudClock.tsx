@@ -71,7 +71,7 @@ export function JHudClock({
   })
 
   return (
-    <div className={className} style={{ display: 'inline-flex', flexDirection: 'column', alignItems: 'center', gap: 6, fontFamily: "'Courier New', monospace", ...style }}>
+    <div className={className} style={{ display: 'inline-flex', flexDirection: 'column', alignItems: 'center', gap: 6, fontFamily: "var(--j-font)", ...style }}>
       {analog && (
         <svg width={size} height={size}>
           {/* Outer ring */}
@@ -90,7 +90,7 @@ export function JHudClock({
             const pr = R - 18
             return (
               <text key={i} x={cx + pr * Math.sin(a)} y={cy - pr * Math.cos(a) + 4}
-                textAnchor="middle" fill={accent} fontSize={8} fontFamily="'Courier New'" opacity={.7}>
+                textAnchor="middle" fill={accent} fontSize={8} fontFamily="Rajdhani" opacity={.7}>
                 {i === 0 ? '12' : i * 3}
               </text>
             )
