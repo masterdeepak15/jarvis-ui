@@ -80,7 +80,7 @@ export function JArcMeter({
           textTransform: 'uppercase',
           marginBottom:  4,
           textAlign:     'center',
-          fontFamily:    "'Courier New', monospace",
+          fontFamily:    "var(--j-font)",
         }}>
           {label}
         </div>
@@ -100,7 +100,7 @@ export function JArcMeter({
           textAlign:     'center',
           color:         level > 0 ? 'var(--j-accent)' : 'var(--j-text-dim)',
           transition:    'color 0.2s',
-          fontFamily:    "'Courier New', monospace",
+          fontFamily:    "var(--j-font)",
         }}>
           {level} / {totalArcs}
         </div>

@@ -1,3 +1,4 @@
+import './styles/jarvis-fonts.css'
 // Styles — consumers import once: import 'jarvis-ui/styles'
 import './styles/jarvis-theme.css'
 import './styles/jarvis-ui.css'

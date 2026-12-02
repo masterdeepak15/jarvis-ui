@@ -65,7 +65,7 @@ export function JAlert({ state = 'active', title, children, dismissible = false,
         padding:     '10px 14px 10px 16px',
         background:  bg,
         clipPath:    'polygon(0 0, 100% 0, calc(100% - 8px) 100%, 0 100%)',
-        fontFamily:  "'Courier New', monospace",
+        fontFamily:  "var(--j-font)",
       }}
     >
       {/* Left accent rail */}

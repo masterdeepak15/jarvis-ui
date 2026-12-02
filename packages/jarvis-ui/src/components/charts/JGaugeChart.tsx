@@ -103,14 +103,14 @@ export function JGaugeChart({
         {/* Center value */}
         <text x={CX} y={100} textAnchor="middle"
               className="j-chart-donut-center-val"
-              style={{ fontFamily: "'Courier New', monospace" }}>
+              style={{ fontFamily: "var(--j-font)" }}>
           {displayValue ?? fmt(value)}
         </text>
         {/* Label */}
         {label && (
           <text x={CX} y={114} textAnchor="middle"
                 className="j-chart-donut-center-lbl"
-                style={{ fontFamily: "'Courier New', monospace" }}>
+                style={{ fontFamily: "var(--j-font)" }}>
             {label}
           </text>
         )}

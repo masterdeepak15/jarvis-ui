@@ -26,7 +26,7 @@
   border: 1px solid var(--j-accent-35);
   border-radius: 0;
   color: var(--j-accent);
-  font-family: 'Courier New', monospace;
+  font-family: var(--j-font);
   font-size: 10px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -39,7 +39,7 @@
   border-top-color: var(--j-accent-35) !important;
 }
 .j-map-tooltip {
-  font-family: 'Courier New', monospace;
+  font-family: var(--j-font);
   font-size: 10px;
   color: var(--j-accent);
   letter-spacing: 0.08em;
@@ -85,7 +85,7 @@
   position: relative;
   background: var(--j-bg);
   overflow: hidden;
-  font-family: 'Courier New', monospace;
+  font-family: var(--j-font);
 }
 
 /* Corner brackets on map container */
@@ -130,7 +130,7 @@
   border: 1px solid var(--j-accent-35);
   color: var(--j-accent);
   font-size: 14px;
-  font-family: 'Courier New', monospace;
+  font-family: var(--j-font);
   cursor: pointer;
   display: flex; align-items: center; justify-content: center;
   transition: all 0.15s;
@@ -162,7 +162,7 @@
   background: var(--j-bg-card);
   border: 1px solid var(--j-border);
   padding: 10px 12px;
-  font-family: 'Courier New', monospace;
+  font-family: var(--j-font);
   font-size: 9px;
   clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);
   max-width: 180px;
@@ -203,7 +203,7 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  font-family: 'Courier New', monospace;
+  font-family: var(--j-font);
   font-size: 9px;
   color: var(--j-accent-50);
   letter-spacing: 0.08em;

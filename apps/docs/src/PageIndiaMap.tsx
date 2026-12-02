@@ -158,7 +158,7 @@ export function PageIndiaMap() {
       </div>
 
       {/* ─ breadcrumb ─ */}
-      <div style={{ display: 'flex', alignItems: 'center', gap: 6, fontFamily: "'Courier New',monospace", fontSize: 9 }}>
+      <div style={{ display: 'flex', alignItems: 'center', gap: 6, fontFamily: "var(--j-font)", fontSize: 9 }}>
         <button
           onClick={() => drillUp('states')}
           style={{ background: 'none', border: 'none', color: crumb.level==='states'?'var(--j-accent)':'var(--j-text-muted)', cursor:'pointer', fontFamily:"inherit", fontSize:'inherit', letterSpacing:'0.1em', padding:0, textDecoration: crumb.level!=='states'?'underline':undefined }}
@@ -234,7 +234,7 @@ export function PageIndiaMap() {
             <div style={{
               position:'absolute', top:10, left:'50%', transform:'translateX(-50%)',
               background:'var(--j-bg-card)', border:'1px solid var(--j-accent-35)',
-              padding:'4px 12px', fontFamily:"'Courier New',monospace", fontSize:10,
+              padding:'4px 12px', fontFamily:"var(--j-font)", fontSize:10,
               color:'var(--j-accent)', letterSpacing:'0.12em', pointerEvents:'none',
               zIndex:1000, whiteSpace:'nowrap',
               clipPath:'polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)',
@@ -267,7 +267,7 @@ export function PageIndiaMap() {
               padding:'8px 10px',
               background: crumb.level===lvl ? 'var(--j-accent-12)' : 'var(--j-bg-card)',
               border:`1px solid ${crumb.level===lvl?'var(--j-accent-35)':'var(--j-border-dim)'}`,
-              fontFamily:"'Courier New',monospace",
+              fontFamily:"var(--j-font)",
               clipPath:'polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)',
               opacity: i > (['states','districts','taluks'].indexOf(crumb.level)) ? 0.4 : 1,
             }}>

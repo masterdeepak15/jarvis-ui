@@ -15,7 +15,7 @@ const BASE_STYLE: React.CSSProperties = {
   display:        'flex',
   alignItems:     'center',
   gap:            10,
-  fontFamily:     "'Courier New', monospace",
+  fontFamily:     "var(--j-font)",
   fontSize:       11,
   letterSpacing:  '.10em',
   textTransform:  'uppercase',

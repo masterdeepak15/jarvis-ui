@@ -47,7 +47,7 @@ export function JDatePicker({
     background:    'var(--j-bg-panel)',
     border:        '1px solid var(--j-border)',
     color:         value ? 'var(--j-accent)' : 'var(--j-text-dim)',
-    fontFamily:    "'Courier New', monospace",
+    fontFamily:    "var(--j-font)",
     fontSize:      12,
     letterSpacing: '.08em',
     cursor:        disabled ? 'not-allowed' : 'pointer',
@@ -66,7 +66,7 @@ export function JDatePicker({
     clipPath:   'polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%)',
     padding:    '8px 12px',
     color:      'var(--j-text-primary)',
-    fontFamily: "'Courier New', monospace",
+    fontFamily: "var(--j-font)",
   }
 
   const disabled_matchers = [

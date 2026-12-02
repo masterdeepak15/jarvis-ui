@@ -76,7 +76,7 @@ export function JTable({
       background: 'var(--j-bg-card)',
       border:     '1px solid var(--j-accent-12)',
       overflow:   'hidden',
-      fontFamily: "'Courier New', monospace",
+      fontFamily: "var(--j-font)",
     }}>
       {/* Top scan bar */}
       <div style={{ position: 'relative', height: 2, background: 'linear-gradient(90deg,var(--j-accent),var(--j-accent-08))', overflow: 'hidden' }}>
@@ -84,7 +84,7 @@ export function JTable({
       </div>
 
       <div style={{ overflowX: 'auto' }}>
-        <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 11, fontFamily: "'Courier New', monospace" }}>
+        <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 11, fontFamily: "var(--j-font)" }}>
           <thead>
             <tr>
               {columns.map(col => (

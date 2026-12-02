@@ -65,7 +65,7 @@ export function JSidebar({
           letterSpacing: '.20em',
           textTransform: 'uppercase',
           color:         'var(--j-accent)',
-          fontFamily:    "'Courier New', monospace",
+          fontFamily:    "var(--j-font)",
         }}>
           {systemName}
         </div>
@@ -105,7 +105,7 @@ export function JSidebar({
         justifyContent: 'space-between',
         alignItems:     'center',
         padding:        '8px 14px',
-        fontFamily:     "'Courier New', monospace",
+        fontFamily:     "var(--j-font)",
         fontSize:       8,
         color:          'var(--j-text-dim)',
         letterSpacing:  '.08em',

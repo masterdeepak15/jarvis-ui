@@ -70,7 +70,7 @@ function JToast({ id: _id, state, message, title, duration, onDismiss }: ToastPr
         border:        `1px solid color-mix(in srgb, ${color} 25%, transparent)`,
         clipPath:      'polygon(8px 0%, 100% 0%, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0% 100%, 0% 8px)',
         boxShadow:     `0 0 16px color-mix(in srgb, ${color} 18%, transparent)`,
-        fontFamily:    "'Courier New', monospace",
+        fontFamily:    "var(--j-font)",
         animation:     'j-slide-in 0.3s ease-out both',
         pointerEvents: 'all',
       }}

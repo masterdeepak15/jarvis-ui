@@ -33,7 +33,7 @@ export function JToggle({
       gap:        8,
       cursor:     disabled ? 'not-allowed' : 'pointer',
       opacity:    disabled ? 0.4 : 1,
-      fontFamily: "'Courier New', monospace",
+      fontFamily: "var(--j-font)",
       fontSize:   11,
       color:      'var(--j-text-primary)',
       userSelect: 'none',

@@ -159,7 +159,7 @@ export function JNodeGraph({
         background: 'var(--j-bg-card)',
         overflow:   'hidden',
         border:     '1px solid var(--j-accent-18)',
-        fontFamily: "'Courier New', monospace",
+        fontFamily: "var(--j-font)",
       } as CSSProperties}
       onMouseMove={onMouseMove}
       onMouseUp={stopDrag}
@@ -231,7 +231,7 @@ export function JNodeGraph({
                   x={F((x1 + x2) / 2)}
                   y={F((y1 + y2) / 2 - 10)}
                   textAnchor="middle"
-                  fontFamily="'Courier New',monospace"
+                  fontFamily="Rajdhani,sans-serif"
                   fontSize="8"
                   fill={col}
                   letterSpacing="1"

@@ -35,7 +35,7 @@ function getVisiblePages(page: number, totalPages: number, pageSize: number): nu
 const BASE_BTN: CSSProperties = {
   padding:       '5px 10px',
   fontSize:      11,
-  fontFamily:    "'Courier New', monospace",
+  fontFamily:    "var(--j-font)",
   letterSpacing: '0.08em',
   clipPath:      'polygon(4px 0, 100% 0, calc(100% - 4px) 100%, 0 100%)',
   cursor:        'pointer',
@@ -82,7 +82,7 @@ export function JPagination({
   return (
     <nav
       aria-label="Pagination"
-      style={{ display: 'flex', alignItems: 'center', gap: 6, fontFamily: "'Courier New', monospace" }}
+      style={{ display: 'flex', alignItems: 'center', gap: 6, fontFamily: "var(--j-font)" }}
     >
       {showFirstLast && (
         <button type="button" disabled={atStart} onClick={() => goTo(1)} style={navStyle(atStart)}>

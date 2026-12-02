@@ -47,7 +47,7 @@
     fill: var(--j-text-primary);
     opacity: 0.45;
     font-size: 8px;
-    font-family: 'Courier New', monospace;
+    font-family: var(--j-font);
     letter-spacing: 0.03em;
     text-transform: uppercase;
 }
@@ -55,7 +55,7 @@
 .j-chart-value-label {
     fill: var(--j-accent);
     font-size: 8px;
-    font-family: 'Courier New', monospace;
+    font-family: var(--j-font);
     font-weight: bold;
     letter-spacing: 0.03em;
 }
@@ -111,7 +111,7 @@
 .j-chart-donut-center-val {
     fill: var(--j-accent);
     font-size: 18px;
-    font-family: 'Courier New', monospace;
+    font-family: var(--j-font);
     font-weight: bold;
     letter-spacing: 0.05em;
 }
@@ -120,7 +120,7 @@
     fill: var(--j-text-primary);
     opacity: 0.5;
     font-size: 7px;
-    font-family: 'Courier New', monospace;
+    font-family: var(--j-font);
     text-transform: uppercase;
     letter-spacing: 0.1em;
 }
@@ -138,7 +138,7 @@
     align-items: center;
     gap: 6px;
     font-size: 9px;
-    font-family: 'Courier New', monospace;
+    font-family: var(--j-font);
     text-transform: uppercase;
     letter-spacing: 0.05em;
     color: var(--j-text-primary);

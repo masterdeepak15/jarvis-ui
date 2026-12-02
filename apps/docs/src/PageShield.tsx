@@ -336,7 +336,7 @@ function HexCell({ value, label, state }: { value: string, label: string, state?
           transform="scale(0.88) translate(5.85,4.4)"
         />
       </svg>
-      <div style={{ fontSize: 14, color: col, fontFamily: "'Courier New',monospace", fontWeight: 700, lineHeight: 1 }}>
+      <div style={{ fontSize: 14, color: col, fontFamily: "var(--j-font)", fontWeight: 700, lineHeight: 1 }}>
         {value}
       </div>
       <div style={{ fontSize: 7, color: 'var(--j-text-muted)', letterSpacing: '0.15em', lineHeight: 1 }}>
@@ -373,7 +373,7 @@ export function PageShield() {
   return (
     <div style={{
       display: 'flex', flexDirection: 'column', gap: 24,
-      fontFamily: "'Courier New',monospace",
+      fontFamily: "var(--j-font)",
     }}>
 
       {/* ── Top identity bar ──────────────────────────────────────────── */}
@@ -389,7 +389,7 @@ export function PageShield() {
             <polygon points="24,6 42,14 42,26 24,42 6,26 6,14"
               fill="var(--j-accent-18)" stroke="var(--j-accent-50)" strokeWidth={1} />
             <text x="24" y="29" textAnchor="middle"
-              style={{ fill: 'var(--j-accent)', fontSize: 13, fontWeight: 700, fontFamily: 'Courier New' }}>
+              style={{ fill: 'var(--j-accent)', fontSize: 13, fontWeight: 700, fontFamily: 'Rajdhani' }}>
               S
             </text>
           </svg>
@@ -467,7 +467,7 @@ export function PageShield() {
           <div style={{ display: 'flex', gap: 8, marginTop: 16 }}>
             {(['LOW','MODERATE','HIGH','CRITICAL'] as const).map(t => (
               <button key={t} onClick={() => setThreatLevel(t)} style={{
-                padding: '4px 10px', fontFamily: "'Courier New',monospace", fontSize: 7,
+                padding: '4px 10px', fontFamily: "var(--j-font)", fontSize: 7,
                 letterSpacing: '0.12em', cursor: 'pointer',
                 background: threatLevel === t ? 'var(--j-accent-18)' : 'var(--j-bg-card)',
                 border: `1px solid ${threatLevel === t ? 'var(--j-accent)' : 'var(--j-border-dim)'}`,
